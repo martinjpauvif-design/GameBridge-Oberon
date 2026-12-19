@@ -1,0 +1,20 @@
+name: GameBridge
+options:
+  deploymentTarget:
+    iOS: '16.0'
+targets:
+  GameBridge:
+    type: application
+    platform: iOS
+    sources: [Sources]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.gamebridge.local
+        SWIFT_VERSION: '5.0'
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_NSLocalNetworkUsageDescription: GameBridge comunica los mandos con OberonRemote por la red local.
+        INFOPLIST_KEY_CFBundleDisplayName: GameBridge
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        TARGETED_DEVICE_FAMILY: '1'
+        MARKETING_VERSION: '0.2.0'
+        CURRENT_PROJECT_VERSION: '1'
